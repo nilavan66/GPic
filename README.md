@@ -23,12 +23,6 @@
 
 ---
 
-## 📖 Overview
-
-GPic is a native Android app written in Kotlin. It has a full-screen camera built on **CameraX**. While the camera is open, a bound location service follows the device's GPS position, and the coordinates are saved with each photo you take. Photos are saved to the shared `Pictures/Gpic` folder. Their details (path, time, location, size) go into a local **Room** database, which feeds a date-grouped gallery and a swipeable photo viewer that can open each photo's location in Google Maps.
-
----
-
 ## ✨ Task completed
 
 - Implemented a custom camera functionality to capture photos (using CameraX).
