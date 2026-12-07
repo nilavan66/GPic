@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📸 GPic
+# GPic
 
 **A clean, lightweight Android camera app that saves the GPS location with every photo and keeps them in a date-grouped gallery.**
 
