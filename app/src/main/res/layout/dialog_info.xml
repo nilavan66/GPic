@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="12dp"
+    android:paddingBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bottom_dialog"
+        android:orientation="vertical"
+        android:paddingTop="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="24dp">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="@string/info"
+                android:src="@drawable/ic_info"
+                app:tint="@color/white" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="@string/info"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ScrollView
+            android:id="@+id/scrollInfoContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:clipToPadding="false"
+            android:overScrollMode="ifContentScrolls"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="24dp"
+            android:scrollbars="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.example.gpic.view.component.InfoItemView
+                    android:id="@+id/itemFileName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:infoContentBold="true"
+                    app:infoIcon="@drawable/ic_image"
+                    app:infoTitle="@string/info_file_name_label" />
+
+                <com.example.gpic.view.component.InfoItemView
+                    android:id="@+id/itemPath"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:infoContentBold="false"
+                    app:infoIcon="@drawable/ic_folder"
+                    app:infoTitle="@string/info_path_label" />
+
+                <com.example.gpic.view.component.InfoItemView
+                    android:id="@+id/itemDateTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:infoContentBold="true"
+                    app:infoIcon="@drawable/ic_calendar"
+                    app:infoTitle="@string/info_date_time_label" />
+
+                <com.example.gpic.view.component.InfoItemView
+                    android:id="@+id/itemLocation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:infoContentBold="true"
+                    app:infoIcon="@drawable/ic_location"
+                    app:infoTitle="@string/info_location_label" />
+
+                <com.example.gpic.view.component.InfoItemView
+                    android:id="@+id/itemFileSize"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:infoContentBold="true"
+                    app:infoIcon="@drawable/ic_file"
+                    app:infoTitle="@string/info_file_size_label" />
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="24dp">
+
+    <com.example.gpic.view.component.StatusCardView
+        android:id="@+id/locationPermissionCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:statusButtonText="@string/enable_location"
+        app:statusIcon="@drawable/ic_location_off"
+        app:statusMessage="@string/location_permission_message"
+        app:statusTitle="@string/location_permission_title" />
+
+</FrameLayout>

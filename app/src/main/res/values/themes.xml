@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.GPic" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.GPic" parent="Base.Theme.GPic" />
+
+    <style name="Theme.GPic.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+
+    <style name="Theme.GPic.Gallery" parent="Theme.Material3.Light.NoActionBar" />
+</resources>

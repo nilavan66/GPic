@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="StatusCardView">
+        <attr name="statusIcon" format="reference" />
+        <attr name="statusTitle" format="string" />
+        <attr name="statusMessage" format="string" />
+        <attr name="statusButtonText" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="InfoItemView">
+        <attr name="infoIcon" format="reference" />
+        <attr name="infoTitle" format="string" />
+        <attr name="infoContent" format="string" />
+        <attr name="infoSubtitle" format="string" />
+        <attr name="infoContentBold" format="boolean" />
+    </declare-styleable>
+</resources>
